@@ -1,0 +1,76 @@
+@use "../../styles/variables" as *;
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  height: 80px;
+  padding: 0 2rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: rgba(5, 11, 20, 0.85);
+  backdrop-filter: blur(10px);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+
+    font-weight: 700;
+    font-size: 1.1rem;
+  }
+
+  &__logo-icon {
+    font-size: 1.2rem;
+  }
+
+  &__menu {
+    display: flex;
+    gap: 2rem;
+
+    a {
+      color: $text-secondary;
+      font-size: 0.95rem;
+
+      transition: color 0.25s ease;
+
+      &:hover {
+        color: $text-primary;
+      }
+    }
+  }
+
+  &__cta {
+    padding: 0.8rem 1.3rem;
+    border-radius: 12px;
+
+    font-weight: 600;
+
+    background: linear-gradient(135deg, $accent-blue, $accent-cyan);
+
+    transition: transform 0.25s ease, opacity 0.25s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      opacity: 0.9;
+    }
+  }
+}
+
+/* responsive */
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0 1rem;
+
+    &__menu {
+      display: none;
+    }
+  }
+}

@@ -1,0 +1,124 @@
+@use "../../styles/variables" as *;
+
+.footer {
+  padding: 4rem 1.5rem 1.5rem;
+  background: #040a13;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+
+  &__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+    gap: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  &__brand {
+    p {
+      margin-top: 1rem;
+      max-width: 320px;
+      color: $text-secondary;
+      line-height: 1.8;
+      font-size: 0.95rem;
+    }
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-weight: 700;
+    font-size: 1.2rem;
+  }
+
+  &__logo-icon {
+    font-size: 1.2rem;
+  }
+
+  &__links,
+  &__contact {
+    h4 {
+      margin-bottom: 1rem;
+      font-size: 1rem;
+      font-weight: 700;
+      color: $text-primary;
+    }
+  }
+
+  &__links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+
+    a {
+      color: $text-secondary;
+      font-size: 0.95rem;
+      transition: color 0.25s ease;
+
+      &:hover {
+        color: $text-primary;
+      }
+    }
+  }
+
+  &__contact {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+
+  &__contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.7rem;
+    color: $text-secondary;
+    font-size: 0.95rem;
+    line-height: 1.6;
+
+    svg {
+      flex-shrink: 0;
+      margin-top: 0.1rem;
+      font-size: 1.1rem;
+      color: $accent-blue;
+    }
+  }
+
+  &__bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    text-align: center;
+
+    p {
+      color: $text-secondary;
+      font-size: 0.9rem;
+    }
+  }
+}
+
+@media (max-width: 1000px) {
+  .footer {
+    &__container {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+}
+
+@media (max-width: 680px) {
+  .footer {
+    padding: 3rem 1rem 1.2rem;
+
+    &__container {
+      grid-template-columns: 1fr;
+      gap: 1.8rem;
+    }
+
+    &__brand {
+      p {
+        max-width: 100%;
+      }
+    }
+  }
+}

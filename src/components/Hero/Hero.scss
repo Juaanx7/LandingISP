@@ -1,0 +1,145 @@
+@use "../../styles/variables" as *;
+
+.hero {
+  position: relative;
+
+  min-height: calc(100vh - 80px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 6rem 1.5rem 5rem;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(circle at top, rgba(23, 133, 255, 0.35), transparent 45%),
+    linear-gradient(180deg, #07111f 0%, #08101c 45%, #060c16 100%);
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+
+    background: radial-gradient(
+      circle at center,
+      transparent 40%,
+      rgba(0, 0, 0, 0.35) 100%
+    );
+
+    pointer-events: none;
+  }
+
+  &__content {
+    position: relative;
+    z-index: 1;
+
+    max-width: 900px;
+
+    text-align: center;
+  }
+
+  &__badge {
+    display: inline-block;
+
+    margin-bottom: 1.2rem;
+
+    padding: 0.45rem 0.9rem;
+
+    border: 1px solid rgba(34, 211, 238, 0.25);
+    border-radius: 999px;
+
+    color: $accent-cyan;
+
+    background: rgba(34, 211, 238, 0.08);
+
+    font-size: 0.8rem;
+
+    letter-spacing: 0.08em;
+
+    text-transform: uppercase;
+  }
+
+  &__title {
+    font-size: clamp(3rem, 8vw, 6rem);
+
+    line-height: 0.95;
+
+    font-weight: 800;
+
+    letter-spacing: -0.04em;
+
+    margin-bottom: 1.5rem;
+
+    span {
+      color: $accent-blue;
+    }
+  }
+
+  &__subtitle {
+    max-width: 680px;
+
+    margin: 0 auto 2rem;
+
+    color: $text-secondary;
+
+    font-size: 1.1rem;
+
+    line-height: 1.7;
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: center;
+
+    gap: 1rem;
+
+    flex-wrap: wrap;
+  }
+
+  &__btn {
+    min-width: 180px;
+
+    padding: 1rem 1.4rem;
+
+    border-radius: 14px;
+
+    font-weight: 700;
+
+    transition: transform 0.25s ease, opacity 0.25s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+    }
+
+    &--primary {
+      background: linear-gradient(135deg, $accent-blue, $accent-cyan);
+      color: white;
+    }
+
+    &--secondary {
+      background: rgba(255, 255, 255, 0.06);
+
+      border: 1px solid rgba(255, 255, 255, 0.08);
+
+      color: $text-primary;
+    }
+  }
+}
+
+/* responsive */
+
+@media (max-width: 900px) {
+  .hero {
+    padding-top: 5rem;
+
+    &__subtitle {
+      font-size: 1rem;
+    }
+
+    &__btn {
+      width: 100%;
+      max-width: 280px;
+    }
+  }
+}
