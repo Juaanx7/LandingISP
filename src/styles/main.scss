@@ -27,3 +27,36 @@ a {
 #root {
   min-height: 100vh;
 }
+
+button,
+a {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid $accent-blue;
+  outline-offset: 2px;
+}
+
+a,
+button {
+  transition: all 0.2s ease;
+}
+
+::selection {
+  background: $accent-blue;
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050c16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: $accent-blue;
+  border-radius: 20px;
+}

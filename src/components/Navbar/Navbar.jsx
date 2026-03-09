@@ -9,9 +9,9 @@ function Navbar() {
       </div>
 
       <nav className="navbar__menu">
-        <a href="#plans">Plans</a>
-        <a href="#coverage">Coverage</a>
         <a href="#support">Support</a>
+        <a href="#plans">Plans</a>
+        <a href="#coverage">Coverage</a>        
         <a href="#about">About</a>
       </nav>
 

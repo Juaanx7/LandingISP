@@ -1,16 +1,56 @@
-# React + Vite
+# VelocNet Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Modern landing page for a fictional internet service provider, built to showcase frontend development skills and UI/UX design for SaaS-style websites.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+(agregarás el link después del deploy)
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- SCSS (modular component architecture)
+- Framer Motion (animations)
+- React Icons
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Modern SaaS-style UI
+- Fully responsive design
+- Smooth scroll navigation
+- Animated sections
+- Pricing plans layout
+- Coverage section with network visualization
+- Call-to-action conversion section
+
+## Project Structure
+
+- src
+- components
+- Navbar
+- Hero
+- Benefits
+- Pricing
+- Coverage
+- CTA
+- Footer
+
+- styles
+- main.scss
+- variables.scss
+
+
+## Design Inspiration
+
+The visual style was inspired by modern technology and connectivity platforms such as Starlink and contemporary SaaS landing pages.
+
+## Purpose
+
+This project was created as part of a portfolio to demonstrate the ability to build modern, responsive, animated landing pages using React and modern frontend tooling.
+
+## Author
+
+Juan Acosta Quiñones
+
+Full Stack Web Developer
