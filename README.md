@@ -4,7 +4,7 @@ Modern landing page for a fictional internet service provider, built to showcase
 
 ## Live Demo
 
-(agregarás el link después del deploy)
+https://landingisp.onrender.com
 
 ## Technologies Used
 
