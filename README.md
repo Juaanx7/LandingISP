@@ -1,56 +1,103 @@
-# VelocNet Landing Page
+# VelocNet — Landing page de servicios de Internet
 
-Modern landing page for a fictional internet service provider, built to showcase frontend development skills and UI/UX design for SaaS-style websites.
+Landing page para una empresa ficticia de servicios de Internet, desarrollada como proyecto de portfolio para mostrar mis habilidades de desarrollo frontend.
 
-## Live Demo
+La propuesta presenta planes, beneficios y cobertura mediante una interfaz responsive con animaciones de entrada.
 
-https://landingisp.onrender.com
+**[Ver demo →](https://landingisp.onrender.com)**
 
-## Technologies Used
+<img width="2514" height="1099" alt="Captura de pantalla 2026-12-03 213054" src="https://github.com/user-attachments/assets/69833095-ae03-4805-b5ae-8b14d1270b5d" />
+
+
+## Objetivo
+
+Construir una página comercial que permita entender la propuesta del servicio, comparar planes y encontrar las llamadas a la acción.
+
+Mi experiencia como técnico en el área de Internet me sirvió como contexto para elegir la temática del proyecto.
+
+## Características
+
+- Presentación principal del servicio.
+- Sección de beneficios.
+- Comparación de tres planes, con uno destacado.
+- Sección de cobertura con un mapa ilustrativo.
+- Llamadas a la acción.
+- Diseño adaptable a distintos tamaños de pantalla.
+- Animaciones de entrada al recorrer las secciones.
+
+## Alcance
+
+VelocNet es una empresa ficticia. Los precios, velocidades, estadísticas y datos de cobertura son ilustrativos.
+
+El proyecto se centra en la interfaz frontend: no incluye contratación de servicios, procesamiento de pagos ni consulta real de cobertura.
+
+Los botones comerciales forman parte de la demostración y utilizan enlaces internos. El botón de WhatsApp todavía no tiene una integración de contacto real.
+
+## Tecnologías
 
 - React
+- JavaScript
 - Vite
-- SCSS (modular component architecture)
-- Framer Motion (animations)
+- SCSS
+- Framer Motion
 - React Icons
 
-## Features
+## Decisiones de implementación
 
-- Modern SaaS-style UI
-- Fully responsive design
-- Smooth scroll navigation
-- Animated sections
-- Pricing plans layout
-- Coverage section with network visualization
-- Call-to-action conversion section
+### Organización por componentes
 
-## Project Structure
+Cada sección está separada en un componente con sus propios estilos, facilitando su mantenimiento y modificación.
 
-- src
-- components
-- Navbar
-- Hero
-- Benefits
-- Pricing
-- Coverage
-- CTA
-- Footer
+### Presentación de planes
 
-- styles
-- main.scss
-- variables.scss
+Los planes se definen en un arreglo de datos y se renderizan mediante una estructura compartida. El plan destacado incorpora diferencias visuales para establecer una jerarquía.
 
+### Animaciones
 
-## Design Inspiration
+Framer Motion permite mostrar las secciones cuando entran en el área visible y escalonar la aparición de los planes. Las animaciones de entrada se ejecutan una sola vez por elemento.
 
-The visual style was inspired by modern technology and connectivity platforms such as Starlink and contemporary SaaS landing pages.
+## Ejecutar localmente
 
-## Purpose
+Requisitos: Node.js 22.12 o posterior y npm.
 
-This project was created as part of a portfolio to demonstrate the ability to build modern, responsive, animated landing pages using React and modern frontend tooling.
+```sh
+git clone https://github.com/Juaanx7/LandingISP.git
+cd LandingISP
+npm install
+npm run dev
+```
 
-## Author
+Abrir la dirección indicada por Vite en la terminal.
 
-Juan Acosta Quiñones
+## Comandos disponibles
 
-Full Stack Web Developer
+```sh
+npm run dev      # Servidor de desarrollo
+npm run build    # Compilación de producción
+npm run preview  # Vista previa de la compilación
+npm run lint     # Análisis estático con ESLint
+```
+
+La versión de producción se genera en `dist/`.
+
+## Organización del código
+
+Los componentes están en `src/components/`:
+
+- `Navbar`: navegación principal.
+- `Hero`: presentación del servicio.
+- `Benefits`: beneficios.
+- `Pricing`: planes y precios.
+- `Coverage`: cobertura ilustrativa.
+- `CTA`: llamadas a la acción.
+- `Footer`: pie de página.
+
+Los estilos generales y las variables compartidas están en `src/styles/`.
+
+## Autor
+
+**Juan Acosta**
+
+[Portfolio](https://juan-acosta-portfolio.vercel.app/) · [GitHub](https://github.com/Juaanx7) · [LinkedIn](https://www.linkedin.com/in/juan-acosta-qui%C3%B1ones/)
+
+[Contacto por correo](mailto:juaanx7@gmail.com)
